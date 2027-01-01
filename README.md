@@ -49,6 +49,11 @@ Large static datasets are **lookup sources**, not files AI should preload comple
 - [`research/HYPOTHESES.md`](./research/HYPOTHESES.md)
 - [`research/TODO.md`](./research/TODO.md)
 
+## Windows client v127
+
+- [Đối chiếu với snapshot v126](database/CLIENT_VERSION_127.md)
+- [Bảng SHA-256 theo phiên bản](database/CLIENT_FILE_COMPARISON_V126_V127.csv)
+
 ## Binary note
 
 Các binary lớn dùng Git LFS. GitHub API có thể hiển thị pointer text thay vì bytes thật. Documentation trong repo đã được xây từ original binary bytes của snapshot hiện tại.
